@@ -1,0 +1,41 @@
+﻿[ÔêÜ] Flutter (Channel stable, 3.38.4, on Microsoft Windows [version 10.0.26200.7309], locale fr-FR) [860ms]
+    ÔÇó Flutter version 3.38.4 on channel stable at C:\Users\SURFACE\flutter
+    ÔÇó Upstream repository https://github.com/flutter/flutter.git
+    ÔÇó Framework revision 66dd93f9a2 (7 days ago), 2025-12-03 14:56:10 -0800
+    ÔÇó Engine revision a5cb96369e
+    ÔÇó Dart version 3.10.3
+    ÔÇó DevTools version 2.51.1
+    ÔÇó Feature flags: enable-web, enable-linux-desktop, enable-macos-desktop, enable-windows-desktop, enable-android, enable-ios, cli-animations, enable-native-assets, omit-legacy-version-file, enable-lldb-debugging
+
+[ÔêÜ] Windows Version (11 Professionnel 64-bit, 25H2, 2009) [2,6s]
+
+[!] Android toolchain - develop for Android devices (Android SDK version 36.1.0) [1ÔÇ»248ms]
+    ÔÇó Android SDK at C:\Users\SURFACE\AppData\Local\Android\Sdk
+    ÔÇó Emulator version 36.3.10.0 (build_id 14472402) (CL:N/A)
+    ÔÇó Platform android-Baklava-ext19, build-tools 36.1.0
+    ÔÇó Java binary at: C:\Program Files\Android\Android Studio\jbr\bin\java
+      This is the JDK bundled with the latest Android Studio installation on this machine.
+      To manually set the JDK path, use: `flutter config --jdk-dir="path/to/jdk"`.
+    ÔÇó Java version OpenJDK Runtime Environment (build 21.0.8+-14196175-b1038.72)
+    X Android license status unknown.
+      Run `flutter doctor --android-licenses` to accept the SDK licenses.
+      See https://flutter.dev/to/windows-android-setup for more details.
+
+[ÔêÜ] Chrome - develop for the web [345ms]
+    ÔÇó Chrome at C:\Program Files\Google\Chrome\Application\chrome.exe
+
+[ÔêÜ] Visual Studio - develop Windows apps (Visual Studio Community 2026 Insiders [11304.161]) [343ms]
+    ÔÇó Visual Studio at C:\Program Files\Microsoft Visual Studio\18\Insiders
+    ÔÇó Visual Studio Community 2026 version 18.3.11304.161
+    ÔÇó The current Visual Studio installation is a pre-release version. It may not be supported by Flutter yet.
+    ÔÇó Windows 10 SDK version 10.0.26100.0
+
+[ÔêÜ] Connected device (3 available) [1ÔÇ»025ms]
+    ÔÇó Windows (desktop) ÔÇó windows ÔÇó windows-x64    ÔÇó Microsoft Windows [version 10.0.26200.7309]
+    ÔÇó Chrome (web)      ÔÇó chrome  ÔÇó web-javascript ÔÇó Google Chrome 143.0.7499.41
+    ÔÇó Edge (web)        ÔÇó edge    ÔÇó web-javascript ÔÇó Microsoft Edge 143.0.3650.66
+
+[ÔêÜ] Network resources [1ÔÇ»177ms]
+    ÔÇó All expected network resources are available.
+
+! Doctor found issues in 1 category.
